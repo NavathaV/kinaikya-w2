@@ -1,0 +1,27 @@
+# .NET
+bin/
+obj/
+*.user
+.vs/
+TestResults/
+
+# SQLite dev databases
+*.db
+*.db-shm
+*.db-wal
+
+# Node / Angular
+node_modules/
+dist/
+.angular/
+
+# Secrets — never commit
+.env
+.env.*
+appsettings.Production.json
+secrets.json
+
+# Claude Code local-only files
+.claude/settings.local.json
+CLAUDE.local.md
+.claude/worktrees/
